@@ -87,7 +87,7 @@ Input Voltage V<sub>in</sub> ≈ 11 V (series resistor R<sub>S</sub> = 1 KΩ)
 
 ## GRAPH (plotted from observed readings):
 
-<img![Uploading image.png…]()
+<img<img width="1466" height="1600" alt="image" src="https://github.com/user-attachments/assets/17401420-22db-4e2c-b472-88b66340b6f0" />
  width="800" alt="Line and load regulation" src="images/exp2_regulation.png" />
 
 ## CALCULATION:
